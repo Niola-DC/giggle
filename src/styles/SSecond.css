@@ -1,0 +1,121 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+  }
+  
+  .app {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .intro, .services, .priority {
+    margin-bottom: 40px;
+  }
+  
+  .intro h1, .priority h2 {
+    font-size: 2em;
+    color: #333;
+  }
+  
+  .intro p, .priority p {
+    font-size: 1em;
+    color: #666;
+  }
+  
+  .highlight {
+    color: #a64ac9;
+  }
+  
+  /* Services Section */
+  .services {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .service-item {
+    flex: 1 1 300px;
+    margin: 10px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .service-item img {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  .service-item h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin: 20px 0 10px;
+  }
+  
+  .service-item p {
+    font-size: 1em;
+    color: #666;
+  }
+  
+  /* Priority Section */
+  .priority .reasons {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .reason-item {
+    flex: 1 1 200px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .reason-item .icon {
+    font-size: 2em;
+    color: #a64ac9;
+  }
+  
+  .reason-item p {
+    font-size: 1em;
+    color: #333;
+  }
+  
+  /* Media Queries for Responsiveness */
+  @media (max-width: 768px) {
+    .intro h1, .priority h2 {
+      font-size: 1.5em;
+    }
+  
+    .services, .priority .reasons {
+      flex-direction: column;
+    }
+  
+    .service-item, .reason-item {
+      margin: 10px 0;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .intro h1, .priority h2 {
+      font-size: 1.2em;
+    }
+  
+    .service-item h3 {
+      font-size: 1.2em;
+    }
+    
+    .service-item p, .reason-item p {
+      font-size: 0.9em;
+    }
+  }

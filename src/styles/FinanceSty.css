@@ -1,0 +1,50 @@
+.finance {
+    background-color: #FFFF;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 20px;
+  }
+  
+  .finance-content {
+    /* max-width: 50%; */
+    margin: 0 2rem;
+
+  }
+  .finance-content h2{
+    font-size: 1.4rem;
+  }
+  .finance-content p{
+    font-size: 0.7rem;
+  }
+  
+  .finance-image {
+    width: 50%;
+    margin: 0 1.2rem;
+
+  }
+  
+  .download-btn {
+    background-color: #000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 0.4em;
+    width: 12em;
+    font-size: 0.6em;
+  }
+
+  /* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .finance {
+    flex-direction: column;
+  }
+  .finance-content{
+    width: 100%;
+    text-align: center;
+  }
+  .finance-image{
+    margin-top: 5rem;
+  }
+}

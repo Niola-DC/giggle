@@ -1,0 +1,72 @@
+/* General Styles */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    border-bottom: 1px solid #eaeaea;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .navbar-links-container a {
+    margin-right: 4rem;
+    text-decoration: none;
+    color: black;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .primary-button {
+    padding: 0.8rem 1.5rem;
+    background-color: black;
+    color: white;
+    outline: none;
+    border: none;
+    border-radius: 0.8rem;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+  
+  .primary-button:hover {
+    background-color: rgb(222, 222, 222);
+    color: #8a2be2;
+  }
+  
+  /* Hamburger Menu */
+  .navbar-menu-container {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 1000px) {
+    .navbar-links-container {
+      display: none;
+    }
+  
+    .primary-button {
+      display: none;
+    }
+  
+    .navbar-menu-container {
+      display: flex;
+    }
+  }
+  
+  @media (max-width: 800px) {
+    .logo {
+      font-size: 20px;
+    }
+  
+    .navbar-links-container a {
+      font-size: 1rem;
+    }
+  }
+  
